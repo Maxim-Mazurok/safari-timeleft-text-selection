@@ -1,0 +1,8 @@
+/* Allow text selection throughout the Timeleft app. */
+html[data-timeleft-selectable],
+html[data-timeleft-selectable] *,
+html[data-timeleft-selectable] *::before,
+html[data-timeleft-selectable] *::after {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Timeleft Text Selection",
+  "version": "1.0.0",
+  "description": "Enables text selection on app.timeleft.com.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.timeleft.com/*"
+      ],
+      "js": [
+        "timeleft.js"
+      ],
+      "css": [
+        "timeleft.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

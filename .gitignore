@@ -1,0 +1,10 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.app/
+*.appex/
+*.mobileprovision
+*.provisionprofile
+*.p12
